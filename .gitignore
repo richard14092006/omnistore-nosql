@@ -1,7 +1,9 @@
-
 .env
+.env.txt
 *.log
 .DS_Store
 Thumbs.db
-.env
-.env.txt
+
+# Backups do MongoDB
+*.archive
+*.tar.gz
